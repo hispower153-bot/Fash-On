@@ -1,0 +1,13 @@
+{
+  "name": "avatar-generator-test",
+  "version": "1.0.0",
+  "description": "얼굴 사진 → 스타일화 아바타 생성 품질 검증용 테스트 스크립트 (Replicate InstantID/face-to-many)",
+  "type": "module",
+  "main": "test-avatar.js",
+  "scripts": {
+    "test": "node test-avatar.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5"
+  }
+}
